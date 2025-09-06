@@ -1,0 +1,27 @@
+{
+  "name": "cosmeticos-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lesmartins1986/cosmeticos-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lesmartins1986/cosmeticos-api/issues"
+  },
+  "homepage": "https://github.com/lesmartins1986/cosmeticos-api#readme"
+}
